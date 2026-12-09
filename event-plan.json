@@ -1,0 +1,705 @@
+{
+  "mode": "deterministic_rule_engine",
+  "ai_configured": false,
+  "ai_source": "none (set GEMINI_API_KEY, OPENAI_API_KEY, or AI_GATEWAY_API_KEY on backend for live LLM)",
+  "event": {
+    "event_name": "TechNova Annual Fest 2027",
+    "event_category": "College Fest",
+    "event_type": "College Fest",
+    "date": "2027-01-06",
+    "location": "Pune University Main Campus",
+    "venue": "Pune University Main Campus",
+    "budget": 150000,
+    "currency": "INR",
+    "guests": 250,
+    "duration_hours": 9,
+    "theme": "Neon Cyber Arena",
+    "notes": "Tech competitions, food stalls, and live indie band finale"
+  },
+  "mastermind": {
+    "profile_key": "college_fest",
+    "scale": "Large-Scale",
+    "urgency": "Healthy Lead Time (28d left)",
+    "days_until": 28,
+    "per_guest": 600,
+    "min_contingency_pct": 12,
+    "min_buffer_mins": 15,
+    "venue_suggestion": "Pune University Main Campus (Campus Main Auditorium & Courtyard)",
+    "summary": "Strategic brief for 'TechNova Annual Fest 2027' (Large-Scale College Fest, 250 guests, 9h, ₹600/guest, Healthy Lead Time (28d left)).",
+    "tasks": [
+      {
+        "id": "T1",
+        "owner": "Workhorse",
+        "title": "Build Duration-Fitted Run-of-Show",
+        "instruction": "Fit 9h core program for 250 guests at 'TechNova Annual Fest 2027' starting ~09:00 with >= 15m transition buffers."
+      },
+      {
+        "id": "T2",
+        "owner": "Workhorse",
+        "title": "Optimize Budget & Protect Contingency",
+        "instruction": "Split ₹150,000 (₹600/guest) across categories and lock >= 12% contingency."
+      },
+      {
+        "id": "T3",
+        "owner": "Workhorse",
+        "title": "Recommend Venues, Vendors & Resources",
+        "instruction": "Source 3 venue tiers near 'Pune University Main Campus' matching 'Neon Cyber Arena' theme and 250 capacity."
+      },
+      {
+        "id": "T4",
+        "owner": "Workhorse",
+        "title": "Build Risk Register, Checklist & Poster Copy",
+        "instruction": "Produce phased tasks anchored to 2027-01-06 (Healthy Lead Time (28d left)), safety/AV checks, and guest invitation copy."
+      }
+    ],
+    "quality_gates": [
+      "Budget total must equal ₹150,000 with >= 12% contingency.",
+      "Zero schedule overlaps; include Setup, Teardown, and >= 15m buffers.",
+      "Checklist must cover Pre-Event, Week-Of, Day-Of, and Post-Event.",
+      "Venue recommendations must accommodate 250 guests with weather/AV fallback.",
+      "Crowd >= 100: require signage, marshals & first-aid station."
+    ]
+  },
+  "plan": {
+    "version": 2,
+    "schedule": [
+      {
+        "id": "S1",
+        "start": "08:00",
+        "end": "09:00",
+        "duration_mins": 60,
+        "title": "Vendor Load-In, Theme Decor & AV Soundcheck",
+        "owner": "Production Lead",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — All Zones",
+        "category": "setup",
+        "notes": "Pre-doors prep & tech check"
+      },
+      {
+        "id": "S2",
+        "start": "09:00",
+        "end": "09:15",
+        "duration_mins": 15,
+        "title": "Pre-Doors Readiness & Volunteer Huddle",
+        "owner": "Event Lead",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Entrance",
+        "category": "buffer",
+        "notes": "15m readiness buffer"
+      },
+      {
+        "id": "S3",
+        "start": "09:15",
+        "end": "10:05",
+        "duration_mins": 50,
+        "title": "Doors Open & Registration Desk",
+        "owner": "Operations Team",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Gate",
+        "category": "program",
+        "notes": "Aligned to 9h window"
+      },
+      {
+        "id": "S4",
+        "start": "10:05",
+        "end": "10:20",
+        "duration_mins": 15,
+        "title": "Transition, Stage Reset & Buffer",
+        "owner": "Floor Manager",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Floor",
+        "category": "buffer",
+        "notes": "15m slack absorbs overruns"
+      },
+      {
+        "id": "S5",
+        "start": "10:20",
+        "end": "11:00",
+        "duration_mins": 40,
+        "title": "Inaugural Ceremony & Welcome Note",
+        "owner": "Student Council",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Stage",
+        "category": "program",
+        "notes": "Aligned to 9h window"
+      },
+      {
+        "id": "S6",
+        "start": "11:00",
+        "end": "11:15",
+        "duration_mins": 15,
+        "title": "Transition, Stage Reset & Buffer",
+        "owner": "Floor Manager",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Floor",
+        "category": "buffer",
+        "notes": "15m slack absorbs overruns"
+      },
+      {
+        "id": "S7",
+        "start": "11:15",
+        "end": "12:55",
+        "duration_mins": 100,
+        "title": "Flagship Competition / Main Track",
+        "owner": "Event Leads",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Halls A & B",
+        "category": "program",
+        "notes": "Aligned to 9h window"
+      },
+      {
+        "id": "S8",
+        "start": "12:55",
+        "end": "13:10",
+        "duration_mins": 15,
+        "title": "Transition, Stage Reset & Buffer",
+        "owner": "Floor Manager",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Floor",
+        "category": "buffer",
+        "notes": "15m slack absorbs overruns"
+      },
+      {
+        "id": "S9",
+        "start": "13:10",
+        "end": "14:00",
+        "duration_mins": 50,
+        "title": "Lunch & Food Stalls Peak Service",
+        "owner": "Catering Lead",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Food Court",
+        "category": "program",
+        "notes": "Aligned to 9h window"
+      },
+      {
+        "id": "S10",
+        "start": "14:00",
+        "end": "14:15",
+        "duration_mins": 15,
+        "title": "Transition, Stage Reset & Buffer",
+        "owner": "Floor Manager",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Floor",
+        "category": "buffer",
+        "notes": "15m slack absorbs overruns"
+      },
+      {
+        "id": "S11",
+        "start": "14:15",
+        "end": "15:30",
+        "duration_mins": 75,
+        "title": "Workshop & Cultural Showcase",
+        "owner": "Cultural Committee",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Stage",
+        "category": "program",
+        "notes": "Aligned to 9h window"
+      },
+      {
+        "id": "S12",
+        "start": "15:30",
+        "end": "15:45",
+        "duration_mins": 15,
+        "title": "Transition, Stage Reset & Buffer",
+        "owner": "Floor Manager",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Floor",
+        "category": "buffer",
+        "notes": "15m slack absorbs overruns"
+      },
+      {
+        "id": "S13",
+        "start": "15:45",
+        "end": "16:35",
+        "duration_mins": 50,
+        "title": "Finals, Judging & Prize Distribution",
+        "owner": "Jury & Hosts",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Stage",
+        "category": "program",
+        "notes": "Aligned to 9h window"
+      },
+      {
+        "id": "S14",
+        "start": "16:35",
+        "end": "16:50",
+        "duration_mins": 15,
+        "title": "Transition, Stage Reset & Buffer",
+        "owner": "Floor Manager",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Floor",
+        "category": "buffer",
+        "notes": "15m slack absorbs overruns"
+      },
+      {
+        "id": "S15",
+        "start": "16:50",
+        "end": "17:40",
+        "duration_mins": 50,
+        "title": "Headliner Performance & Closing",
+        "owner": "Production Lead",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Main Stage",
+        "category": "program",
+        "notes": "Aligned to 9h window"
+      },
+      {
+        "id": "S16",
+        "start": "17:40",
+        "end": "17:55",
+        "duration_mins": 15,
+        "title": "Guest Exit & Crowd Clear Buffer",
+        "owner": "Floor Team",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — Exit",
+        "category": "buffer",
+        "notes": "Safe clearing window"
+      },
+      {
+        "id": "S17",
+        "start": "17:55",
+        "end": "18:40",
+        "duration_mins": 45,
+        "title": "Teardown, Pack-up & Venue Handover",
+        "owner": "Operations Team",
+        "zone": "Pune University Main Campus (Campus Main Auditorium & Courtyard) — All Zones",
+        "category": "teardown",
+        "notes": "Post-event cleanup & sign-off"
+      }
+    ],
+    "budget_items": [
+      {
+        "id": "B1",
+        "category": "Stage, Sound & Lighting",
+        "amount": 31680,
+        "percent": 21.1,
+        "notes": "Optimized for 250 guests",
+        "is_contingency": false
+      },
+      {
+        "id": "B2",
+        "category": "Food & Refreshments",
+        "amount": 34320,
+        "percent": 22.9,
+        "notes": "Optimized for 250 guests",
+        "is_contingency": false
+      },
+      {
+        "id": "B3",
+        "category": "Artist / Speaker & Prizes",
+        "amount": 23760,
+        "percent": 15.8,
+        "notes": "Optimized for 250 guests",
+        "is_contingency": false
+      },
+      {
+        "id": "B4",
+        "category": "Decor & Branding",
+        "amount": 15840,
+        "percent": 10.6,
+        "notes": "Optimized for 250 guests",
+        "is_contingency": false
+      },
+      {
+        "id": "B5",
+        "category": "Marketing & Passes",
+        "amount": 10560,
+        "percent": 7,
+        "notes": "Optimized for 250 guests",
+        "is_contingency": false
+      },
+      {
+        "id": "B6",
+        "category": "Security & Logistics",
+        "amount": 15840,
+        "percent": 10.6,
+        "notes": "Optimized for 250 guests",
+        "is_contingency": false
+      },
+      {
+        "id": "B7",
+        "category": "Contingency & Emergency Reserve",
+        "amount": 18000,
+        "percent": 12,
+        "notes": "Protected 12% reserve mandated by Devil's Advocate",
+        "is_contingency": true
+      }
+    ],
+    "checklist": [
+      {
+        "id": "C-SIM-1796791094435-dot",
+        "phase": "Day-Of",
+        "priority": "high",
+        "due_date": "2027-01-06",
+        "owner": "Emergency Lead",
+        "task": "[Severe Rain / Outdoor Disruption] Broadcast updated covered entrance directions to all confirmed guests 4h prior",
+        "done": false
+      },
+      {
+        "id": "C-SIM-1796791094435-uey",
+        "phase": "Day-Of",
+        "priority": "high",
+        "due_date": "2027-01-06",
+        "owner": "Emergency Lead",
+        "task": "[Severe Rain / Outdoor Disruption] Relocate electrical/PA equipment away from entrance doors and lay anti-slip mats",
+        "done": false
+      },
+      {
+        "id": "C-SIM-1796791094435-mnq",
+        "phase": "Day-Of",
+        "priority": "high",
+        "due_date": "2027-01-06",
+        "owner": "Emergency Lead",
+        "task": "[Severe Rain / Outdoor Disruption] Activate indoor rain-backup hall / covered canopy confirmed with venue",
+        "done": false
+      },
+      {
+        "id": "C1",
+        "phase": "Pre-Event",
+        "due_date": "2026-12-16",
+        "priority": "high",
+        "owner": "Event Lead",
+        "task": "Shortlist and lock venue near Pune University Main Campus for 250 guests",
+        "done": false
+      },
+      {
+        "id": "C2",
+        "phase": "Pre-Event",
+        "due_date": "2026-12-23",
+        "priority": "high",
+        "owner": "Catering Lead",
+        "task": "Finalize catering quote for 250 attendees",
+        "done": false
+      },
+      {
+        "id": "C5",
+        "phase": "Pre-Event",
+        "due_date": "2026-12-30",
+        "priority": "high",
+        "owner": "Catering Lead",
+        "task": "Collect guest dietary/allergy restrictions and label vegan/nut-free stations clearly",
+        "done": false
+      },
+      {
+        "id": "C3",
+        "phase": "Week-Of",
+        "due_date": "2027-01-01",
+        "priority": "medium",
+        "owner": "Comms Lead",
+        "task": "Send schedule and venue directions to guests",
+        "done": false
+      },
+      {
+        "id": "C6",
+        "phase": "Week-Of",
+        "due_date": "2027-01-02",
+        "priority": "high",
+        "owner": "Event Lead",
+        "task": "Verify special requirement: Tech competitions, food stalls, and live indie band finale",
+        "done": false
+      },
+      {
+        "id": "C7",
+        "phase": "Week-Of",
+        "due_date": "2027-01-03",
+        "priority": "high",
+        "owner": "Ops / Tech Lead",
+        "task": "Obtain college administration & local noise/safety clearances",
+        "done": false
+      },
+      {
+        "id": "C8",
+        "phase": "Week-Of",
+        "due_date": "2027-01-03",
+        "priority": "high",
+        "owner": "Ops / Tech Lead",
+        "task": "Test stage PA system, wireless mics, and generator power backup",
+        "done": false
+      },
+      {
+        "id": "C9",
+        "phase": "Week-Of",
+        "due_date": "2027-01-03",
+        "priority": "high",
+        "owner": "Ops / Tech Lead",
+        "task": "Set up dedicated first-aid station and crowd-control volunteers",
+        "done": false
+      },
+      {
+        "id": "C10",
+        "phase": "Week-Of",
+        "due_date": "2027-01-03",
+        "priority": "high",
+        "owner": "Ops / Tech Lead",
+        "task": "Verify sponsor banners, volunteer IDs, and QR check-in scanner",
+        "done": false
+      },
+      {
+        "id": "C4",
+        "phase": "Day-Of",
+        "due_date": "2027-01-06",
+        "priority": "high",
+        "owner": "Operations Lead",
+        "task": "Coordinate vendors and run program schedule",
+        "done": false
+      },
+      {
+        "id": "C11",
+        "phase": "Day-Of",
+        "due_date": "2027-01-06",
+        "priority": "high",
+        "owner": "Safety Lead",
+        "task": "Deploy directional signage, volunteer crowd marshals, and first-aid kit for 250 guests",
+        "done": false
+      },
+      {
+        "id": "C12",
+        "phase": "Day-Of",
+        "due_date": "2027-01-06",
+        "priority": "medium",
+        "owner": "Finance Lead",
+        "task": "Hold 12% Contingency Reserve (₹18,000) strictly for emergencies",
+        "done": false
+      },
+      {
+        "id": "C13",
+        "phase": "Post-Event",
+        "due_date": "2027-01-08",
+        "priority": "medium",
+        "owner": "Event Lead",
+        "task": "Settle final vendor invoices, reconcile contingency spend, and send feedback survey",
+        "done": false
+      },
+      {
+        "id": "C14",
+        "phase": "Post-Event",
+        "due_date": "2027-01-10",
+        "priority": "low",
+        "owner": "Comms Lead",
+        "task": "Share event photos/recap and thank-you notes with speakers, sponsors & guests",
+        "done": false
+      }
+    ],
+    "venues": [
+      {
+        "id": "V1",
+        "tier": "Best Value Fit",
+        "name": "Pune University Main Campus — Campus Innovation Hall",
+        "capacity": 300,
+        "estimated_cost": 28080,
+        "match_score": 94,
+        "indoor_outdoor": "Indoor (AC + Power)",
+        "pros": [
+          "Under budget allocation",
+          "Ample power & easy vendor load-in",
+          "Flexible cancellation"
+        ],
+        "cons": [
+          "Requires custom 'Neon Cyber Arena' lighting/signage"
+        ],
+        "selected": false
+      },
+      {
+        "id": "V2",
+        "tier": "Balanced Recommended",
+        "name": "Pune University Main Campus — Campus Main Auditorium & Courtyard",
+        "capacity": 325,
+        "estimated_cost": 36000,
+        "match_score": 97,
+        "indoor_outdoor": "Indoor Hall + Covered Breakout Foyer",
+        "pros": [
+          "Ideal fit for 250 guests",
+          "Aligns with 'Neon Cyber Arena' aesthetic",
+          "Built-in AV & greenroom"
+        ],
+        "cons": [
+          "Confirm lock deposit early for weekend dates"
+        ],
+        "selected": true
+      },
+      {
+        "id": "V3",
+        "tier": "Premium Showcase",
+        "name": "Pune University Main Campus — Grand Atrium & Skyline Lounge",
+        "capacity": 400,
+        "estimated_cost": 48600,
+        "match_score": 85,
+        "indoor_outdoor": "Hybrid Ballroom + Covered Terrace",
+        "pros": [
+          "Full architectural lighting & valet",
+          "High-impact VIP guest experience"
+        ],
+        "cons": [
+          "Higher venue share trims decor/swag budget"
+        ],
+        "selected": false
+      }
+    ],
+    "vendors_resources": [
+      {
+        "role": "Catering & Hydration",
+        "spec": "250 portions + 10% safety buffer (₹42,000)",
+        "lead_time": "10+ days prior"
+      },
+      {
+        "role": "AV, Sound & Stage",
+        "spec": "PA speakers, 2 wireless mics, projector/LED screen, backup UPS",
+        "lead_time": "7 days prior"
+      },
+      {
+        "role": "Theme Decor (Neon Cyber Arena)",
+        "spec": "Stage backdrop, photo booth wall, wayfinding standees, badges",
+        "lead_time": "5 days prior"
+      },
+      {
+        "role": "Ops & Safety Kit",
+        "spec": "First-aid box, extension reels, gaffer tape, volunteer walkies",
+        "lead_time": "2 days prior"
+      }
+    ],
+    "risks": [
+      {
+        "id": "R1",
+        "category": "Budget",
+        "title": "Vendor Quote Creep & Hidden Taxes",
+        "likelihood": 3,
+        "impact": 4,
+        "mitigation": "Lock 12% Contingency Reserve and insist on itemized all-inclusive quotes."
+      },
+      {
+        "id": "R2",
+        "category": "Schedule",
+        "title": "Session Overruns & Registration Queue",
+        "likelihood": 4,
+        "impact": 3,
+        "mitigation": "Enforce 15m transition buffers and dual-lane QR check-in."
+      },
+      {
+        "id": "R3",
+        "category": "Technical / AV",
+        "title": "Audio Drop, Wi-Fi Congestion or Adapter Mismatch",
+        "likelihood": 3,
+        "impact": 4,
+        "mitigation": "Run 60m pre-doors AV dry-run with offline slide copies and spare HDMI/USB-C adapters."
+      },
+      {
+        "id": "R4",
+        "category": "Crowd & Safety",
+        "title": "Dietary Allergies or Minor Medical Incident",
+        "likelihood": 3,
+        "impact": 4,
+        "mitigation": "Track allergies in Guest Management, label allergens, and staff a first-aid desk."
+      },
+      {
+        "id": "R5",
+        "category": "Weather & Venue",
+        "title": "Weather Disruption or Delayed Venue Handover",
+        "likelihood": 3,
+        "impact": 4,
+        "mitigation": "Verify covered indoor fallback at Pune University Main Campus and contractual load-in time."
+      }
+    ],
+    "invitation": {
+      "headline": "You're Invited: TechNova Annual Fest 2027",
+      "tagline": "Neon Cyber Arena · College Fest · 250 Guests",
+      "date_line": "2027-01-06 · 9 Hours",
+      "location_line": "Pune University Main Campus",
+      "highlights": [
+        "Curated College Fest designed around 'Neon Cyber Arena'",
+        "Seamless run-of-show, interactive sessions & hospitality",
+        "Tech competitions, food stalls, and live indie band finale"
+      ],
+      "rsvp_cta": "RSVP & submit dietary notes before 2027-01-01",
+      "style": "cyber"
+    }
+  },
+  "audit_history": [
+    {
+      "round": 1,
+      "approved": false,
+      "score": 35,
+      "critical_count": 6,
+      "warning_count": 3,
+      "issues": [
+        {
+          "id": "AUD-BUD-CONT",
+          "severity": "critical",
+          "area": "budget",
+          "problem": "Contingency reserve is 0.0% (Mastermind requires >= 12%).",
+          "fix_instruction": "Carve out a dedicated 12% Contingency Reserve by trimming operational categories proportionally."
+        },
+        {
+          "id": "AUD-SCH-BUF",
+          "severity": "critical",
+          "area": "schedule",
+          "problem": "6 back-to-back transitions have < 15m buffer (e.g., Doors Open & Registration Desk -> Inaugural Ceremony & Welcome Note).",
+          "fix_instruction": "Insert 15-minute transition/reset buffers between major blocks."
+        },
+        {
+          "id": "AUD-SCH-SETUP",
+          "severity": "critical",
+          "area": "schedule",
+          "problem": "Missing pre-doors Vendor Load-In, Theme Decor & AV Soundcheck block.",
+          "fix_instruction": "Add a 45-60 minute Setup & Soundcheck block before doors open."
+        },
+        {
+          "id": "AUD-SCH-TEARDOWN",
+          "severity": "warning",
+          "area": "schedule",
+          "problem": "Missing post-event Teardown & Venue Handover block.",
+          "fix_instruction": "Add a post-event Teardown & Handover block."
+        },
+        {
+          "id": "AUD-CHK-POST",
+          "severity": "warning",
+          "area": "checklist",
+          "problem": "Checklist lacks Post-Event vendor settlement and feedback tasks.",
+          "fix_instruction": "Add Post-Event reconciliation and feedback tasks."
+        },
+        {
+          "id": "AUD-CHK-DIET",
+          "severity": "critical",
+          "area": "checklist",
+          "problem": "No dietary/allergy collection task for 250 guests.",
+          "fix_instruction": "Add RSVP dietary tracking and food-station allergen labeling."
+        },
+        {
+          "id": "AUD-CHK-AV",
+          "severity": "critical",
+          "area": "checklist",
+          "problem": "No AV/Wi-Fi/Power dry-run task for a tech-dependent event.",
+          "fix_instruction": "Add AV, mic, and Wi-Fi stress-test checklist items."
+        },
+        {
+          "id": "AUD-CHK-CROWD",
+          "severity": "critical",
+          "area": "checklist",
+          "problem": "Crowd size (250 guests) requires signage, marshals & first-aid readiness.",
+          "fix_instruction": "Add directional signage, volunteer marshals, and first-aid kit tasks."
+        },
+        {
+          "id": "AUD-VEN-MISS",
+          "severity": "warning",
+          "area": "venues",
+          "problem": "No tiered venue & vendor comparison pack attached yet.",
+          "fix_instruction": "Generate 3 venue recommendations with capacity and backup details."
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "approved": true,
+      "score": 100,
+      "critical_count": 0,
+      "warning_count": 0,
+      "issues": []
+    }
+  ],
+  "final_audit": {
+    "round": 2,
+    "approved": true,
+    "score": 100,
+    "critical_count": 0,
+    "warning_count": 0,
+    "issues": []
+  },
+  "id": "evt_mxfmz8z4",
+  "saved_at": "2026-12-09T04:36:55.984Z",
+  "database": "vercel-blob-private",
+  "guests_roster": [
+    {
+      "id": "G-1796791069790",
+      "name": "Aarav Sharma",
+      "email": "aarav@example.com",
+      "role": "VIP / Speaker",
+      "status": "Confirmed",
+      "dietary": "Vegetarian"
+    }
+  ],
+  "created_at": "2026-12-09T04:38:15.944Z",
+  "updated_at": "2026-12-09T04:38:15.944Z"
+}
